@@ -1,0 +1,10 @@
+Naiwa laugh sound
+=================
+File: assets/naiwadiversity/sounds/naiwa_laugh.ogg
+Event: entity.naiwa.laugh
+Source: "原版笑声.wav" from the third-party Naiwa desktop-pet repository
+        https://github.com/yugh6/Naiwa (v1.2.2, distributed there under
+        the PolyForm Noncommercial License 1.0.0 for noncommercial use).
+Note: This is fan-made, noncommercial material derived from the internet
+      "奶蛙大笑" meme. The original voice/performance rights belong to their
+      respective owners. Replace this file if you need a different license.

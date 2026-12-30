@@ -1,0 +1,21 @@
+# Build artifacts & temporary outputs
+build/
+out/
+logs/
+run/
+*.jar
+
+# Showcase harness build cache
+tools/showcase/build-showcase/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

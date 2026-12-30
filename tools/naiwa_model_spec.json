@@ -1,0 +1,1778 @@
+{
+ "texture": 256,
+ "parts": [
+  [
+   "root",
+   null,
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [],
+   "root"
+  ],
+  [
+   "all",
+   "root",
+   [
+    0,
+    24,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [],
+   "all"
+  ],
+  [
+   "body",
+   "all",
+   [
+    0,
+    -5,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "belly_top",
+     [
+      -6,
+      -15,
+      -6,
+      12,
+      2,
+      12
+     ],
+     "body"
+    ],
+    [
+     "belly_mid",
+     [
+      -9,
+      -13,
+      -6,
+      18,
+      11,
+      12
+     ],
+     "body"
+    ],
+    [
+     "belly_low",
+     [
+      -6,
+      -2,
+      -6,
+      12,
+      3,
+      12
+     ],
+     "body"
+    ]
+   ],
+   "body"
+  ],
+  [
+   "belly_patch",
+   "body",
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "belly_plane",
+     [
+      -9,
+      -15,
+      -6.04,
+      18,
+      16,
+      0
+     ],
+     "belly_patch"
+    ]
+   ],
+   "bellyPatch"
+  ],
+  [
+   "leg_left",
+   "all",
+   [
+    3.0,
+    -5,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "leg_l",
+     [
+      -2,
+      0,
+      -2,
+      4,
+      4,
+      4
+     ],
+     "arm"
+    ],
+    [
+     "foot_l",
+     [
+      -2.5,
+      4,
+      -3.5,
+      5,
+      1,
+      6
+     ],
+     "feet"
+    ]
+   ],
+   "legLeft"
+  ],
+  [
+   "leg_right",
+   "all",
+   [
+    -3.0,
+    -5,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "leg_r",
+     [
+      -2,
+      0,
+      -2,
+      4,
+      4,
+      4
+     ],
+     "arm"
+    ],
+    [
+     "foot_r",
+     [
+      -2.5,
+      4,
+      -3.5,
+      5,
+      1,
+      6
+     ],
+     "feet"
+    ]
+   ],
+   "legRight"
+  ],
+  [
+   "head",
+   "body",
+   [
+    0,
+    -17,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "head_top",
+     [
+      -5,
+      -10,
+      -6,
+      10,
+      3,
+      12
+     ],
+     "head"
+    ],
+    [
+     "head_mid",
+     [
+      -6,
+      -7,
+      -6,
+      12,
+      6,
+      12
+     ],
+     "head"
+    ],
+    [
+     "head_low",
+     [
+      -5,
+      -1,
+      -6,
+      10,
+      3,
+      12
+     ],
+     "head"
+    ]
+   ],
+   "head"
+  ],
+  [
+   "arms_belly",
+   "body",
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [],
+   "armsBelly"
+  ],
+  [
+   "arm_ub_r",
+   "arms_belly",
+   [
+    5.6,
+    -15.0,
+    -5.2
+   ],
+   [
+    -0.1980265160959684,
+    0.0,
+    -0.47646741947370685
+   ],
+   [
+    [
+     "arm_ub_r_box",
+     [
+      -2.0,
+      -0.4,
+      -1.5,
+      4,
+      7,
+      3
+     ],
+     "arm"
+    ]
+   ],
+   "armUb_r"
+  ],
+  [
+   "arm_fb_r",
+   "arms_belly",
+   [
+    8.8,
+    -8.8,
+    -6.6
+   ],
+   [
+    -0.2747949029932818,
+    0.0,
+    1.4711276743037345
+   ],
+   [
+    [
+     "arm_fb_r_box",
+     [
+      -2.0,
+      -0.4,
+      -1.5,
+      4,
+      6,
+      3
+     ],
+     "arm"
+    ]
+   ],
+   "armFb_r"
+  ],
+  [
+   "hand_belly_r",
+   "arms_belly",
+   [
+    2.8,
+    -8.2,
+    -8.3
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "hand_belly_r_box",
+     [
+      -2.5,
+      -2.0,
+      -1.0,
+      5,
+      4,
+      2
+     ],
+     "hand"
+    ]
+   ],
+   "handBelly_r"
+  ],
+  [
+   "arm_ub_l",
+   "arms_belly",
+   [
+    -5.6,
+    -15.0,
+    -5.2
+   ],
+   [
+    -0.1980265160959684,
+    0.0,
+    0.47646741947370685
+   ],
+   [
+    [
+     "arm_ub_l_box",
+     [
+      -2.0,
+      -0.4,
+      -1.5,
+      4,
+      7,
+      3
+     ],
+     "arm"
+    ]
+   ],
+   "armUb_l"
+  ],
+  [
+   "arm_fb_l",
+   "arms_belly",
+   [
+    -8.8,
+    -8.8,
+    -6.6
+   ],
+   [
+    -0.2747949029932818,
+    0.0,
+    -1.4711276743037345
+   ],
+   [
+    [
+     "arm_fb_l_box",
+     [
+      -2.0,
+      -0.4,
+      -1.5,
+      4,
+      6,
+      3
+     ],
+     "arm"
+    ]
+   ],
+   "armFb_l"
+  ],
+  [
+   "hand_belly_l",
+   "arms_belly",
+   [
+    -2.8,
+    -8.2,
+    -8.3
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "hand_belly_l_box",
+     [
+      -2.5,
+      -2.0,
+      -1.0,
+      5,
+      4,
+      2
+     ],
+     "hand"
+    ]
+   ],
+   "handBelly_l"
+  ],
+  [
+   "arms_head",
+   "body",
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [],
+   "armsHead"
+  ],
+  [
+   "arm_hb_r",
+   "arms_head",
+   [
+    5.6,
+    -15.0,
+    -4.8
+   ],
+   [
+    -0.0996549039613301,
+    0.0,
+    -2.7301364101760908
+   ],
+   [
+    [
+     "arm_hb_r_box",
+     [
+      -1.5,
+      -0.4,
+      -1.5,
+      3,
+      6,
+      3
+     ],
+     "arm"
+    ]
+   ],
+   "armHb_r"
+  ],
+  [
+   "arm_hf_r",
+   "arms_head",
+   [
+    8.0,
+    -20.5,
+    -5.4
+   ],
+   [
+    0.030388026289453102,
+    0.0,
+    2.323947607757091
+   ],
+   [
+    [
+     "arm_hf_r_box",
+     [
+      -1.5,
+      -0.4,
+      -1.5,
+      3,
+      7,
+      3
+     ],
+     "arm"
+    ]
+   ],
+   "armHf_r"
+  ],
+  [
+   "hand_head_r",
+   "arms_head",
+   [
+    3.2,
+    -25.0,
+    -5.2
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "hand_head_r_box",
+     [
+      -2,
+      -1,
+      -1.5,
+      4,
+      2,
+      3
+     ],
+     "hand"
+    ]
+   ],
+   "handHead_r"
+  ],
+  [
+   "arm_hb_l",
+   "arms_head",
+   [
+    -5.6,
+    -15.0,
+    -4.8
+   ],
+   [
+    -0.0996549039613301,
+    0.0,
+    2.7301364101760908
+   ],
+   [
+    [
+     "arm_hb_l_box",
+     [
+      -1.5,
+      -0.4,
+      -1.5,
+      3,
+      6,
+      3
+     ],
+     "arm"
+    ]
+   ],
+   "armHb_l"
+  ],
+  [
+   "arm_hf_l",
+   "arms_head",
+   [
+    -8.0,
+    -20.5,
+    -5.4
+   ],
+   [
+    0.030388026289453102,
+    0.0,
+    -2.323947607757091
+   ],
+   [
+    [
+     "arm_hf_l_box",
+     [
+      -1.5,
+      -0.4,
+      -1.5,
+      3,
+      7,
+      3
+     ],
+     "arm"
+    ]
+   ],
+   "armHf_l"
+  ],
+  [
+   "hand_head_l",
+   "arms_head",
+   [
+    -3.2,
+    -25.0,
+    -5.2
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "hand_head_l_box",
+     [
+      -2,
+      -1,
+      -1.5,
+      4,
+      2,
+      3
+     ],
+     "hand"
+    ]
+   ],
+   "handHead_l"
+  ],
+  [
+   "snow_cap",
+   "head",
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "snow_cap",
+     [
+      -4.5,
+      -11,
+      -4.5,
+      9,
+      1,
+      9
+     ],
+     "snow"
+    ]
+   ],
+   "snowCap"
+  ],
+  [
+   "crown_tuft",
+   "head",
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "tuft_mid",
+     [
+      -1,
+      -13,
+      -1,
+      2,
+      3,
+      2
+     ],
+     "grass"
+    ],
+    [
+     "tuft_left",
+     [
+      -3,
+      -12,
+      -1,
+      1,
+      2,
+      2
+     ],
+     "grass"
+    ],
+    [
+     "tuft_right",
+     [
+      2,
+      -12,
+      -1,
+      1,
+      2,
+      2
+     ],
+     "grass"
+    ]
+   ],
+   "crownTuft"
+  ],
+  [
+   "leaf_tuft",
+   "head",
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "leaf_a",
+     [
+      4.0,
+      -8.0,
+      -5.0,
+      2,
+      3,
+      2
+     ],
+     "leaf"
+    ],
+    [
+     "leaf_b",
+     [
+      5.0,
+      -9.0,
+      -4.0,
+      2,
+      2,
+      2
+     ],
+     "leaf"
+    ]
+   ],
+   "leafTuft"
+  ],
+  [
+   "eyes_open",
+   "head",
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "eye_l_open",
+     [
+      -4.5,
+      -8.0,
+      -6.06,
+      4,
+      4,
+      0
+     ],
+     "eye_open"
+    ],
+    [
+     "eye_r_open",
+     [
+      0.5,
+      -8.0,
+      -6.06,
+      4,
+      4,
+      0
+     ],
+     "eye_open"
+    ]
+   ],
+   "eyesOpen"
+  ],
+  [
+   "eyes_shut",
+   "head",
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "eye_l_shut",
+     [
+      -4.4,
+      -7.0,
+      -6.06,
+      4,
+      2,
+      0
+     ],
+     "eye_shut"
+    ],
+    [
+     "eye_r_shut",
+     [
+      0.4,
+      -7.0,
+      -6.06,
+      4,
+      2,
+      0
+     ],
+     "eye_shut"
+    ]
+   ],
+   "eyesShut"
+  ],
+  [
+   "mouth_closed",
+   "head",
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "mouth_line",
+     [
+      -2.0,
+      -1.4,
+      -6.06,
+      4,
+      1,
+      0
+     ],
+     "mouth_closed"
+    ]
+   ],
+   "mouthClosed"
+  ],
+  [
+   "mouth_open",
+   "head",
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    [
+     "mouth_laugh",
+     [
+      -4.0,
+      -3.8,
+      -6.06,
+      8,
+      5,
+      0
+     ],
+     "mouth_open"
+    ]
+   ],
+   "mouthOpen"
+  ]
+ ],
+ "boxes": [
+  {
+   "part": "body",
+   "name": "belly_top",
+   "origin": [
+    -6,
+    -15,
+    -6
+   ],
+   "dims": [
+    12,
+    2,
+    12
+   ],
+   "world_origin": [
+    -6.0,
+    4.0,
+    -6.0
+   ],
+   "uv": [
+    1,
+    1
+   ],
+   "painter": "body"
+  },
+  {
+   "part": "body",
+   "name": "belly_mid",
+   "origin": [
+    -9,
+    -13,
+    -6
+   ],
+   "dims": [
+    18,
+    11,
+    12
+   ],
+   "world_origin": [
+    -9.0,
+    6.0,
+    -6.0
+   ],
+   "uv": [
+    50,
+    1
+   ],
+   "painter": "body"
+  },
+  {
+   "part": "body",
+   "name": "belly_low",
+   "origin": [
+    -6,
+    -2,
+    -6
+   ],
+   "dims": [
+    12,
+    3,
+    12
+   ],
+   "world_origin": [
+    -6.0,
+    17.0,
+    -6.0
+   ],
+   "uv": [
+    111,
+    1
+   ],
+   "painter": "body"
+  },
+  {
+   "part": "belly_patch",
+   "name": "belly_plane",
+   "origin": [
+    -9,
+    -15,
+    -6.04
+   ],
+   "dims": [
+    18,
+    16,
+    0
+   ],
+   "world_origin": [
+    -9.0,
+    4.0,
+    -6.04
+   ],
+   "uv": [
+    160,
+    1
+   ],
+   "painter": "belly_patch"
+  },
+  {
+   "part": "leg_left",
+   "name": "leg_l",
+   "origin": [
+    -2,
+    0,
+    -2
+   ],
+   "dims": [
+    4,
+    4,
+    4
+   ],
+   "world_origin": [
+    1.0,
+    19.0,
+    -2.0
+   ],
+   "uv": [
+    179,
+    1
+   ],
+   "painter": "arm"
+  },
+  {
+   "part": "leg_left",
+   "name": "foot_l",
+   "origin": [
+    -2.5,
+    4,
+    -3.5
+   ],
+   "dims": [
+    5,
+    1,
+    6
+   ],
+   "world_origin": [
+    0.5,
+    23.0,
+    -3.5
+   ],
+   "uv": [
+    196,
+    1
+   ],
+   "painter": "feet"
+  },
+  {
+   "part": "leg_right",
+   "name": "leg_r",
+   "origin": [
+    -2,
+    0,
+    -2
+   ],
+   "dims": [
+    4,
+    4,
+    4
+   ],
+   "world_origin": [
+    -5.0,
+    19.0,
+    -2.0
+   ],
+   "uv": [
+    219,
+    1
+   ],
+   "painter": "arm"
+  },
+  {
+   "part": "leg_right",
+   "name": "foot_r",
+   "origin": [
+    -2.5,
+    4,
+    -3.5
+   ],
+   "dims": [
+    5,
+    1,
+    6
+   ],
+   "world_origin": [
+    -5.5,
+    23.0,
+    -3.5
+   ],
+   "uv": [
+    1,
+    25
+   ],
+   "painter": "feet"
+  },
+  {
+   "part": "head",
+   "name": "head_top",
+   "origin": [
+    -5,
+    -10,
+    -6
+   ],
+   "dims": [
+    10,
+    3,
+    12
+   ],
+   "world_origin": [
+    -5.0,
+    -8.0,
+    -6.0
+   ],
+   "uv": [
+    24,
+    25
+   ],
+   "painter": "head"
+  },
+  {
+   "part": "head",
+   "name": "head_mid",
+   "origin": [
+    -6,
+    -7,
+    -6
+   ],
+   "dims": [
+    12,
+    6,
+    12
+   ],
+   "world_origin": [
+    -6.0,
+    -5.0,
+    -6.0
+   ],
+   "uv": [
+    69,
+    25
+   ],
+   "painter": "head"
+  },
+  {
+   "part": "head",
+   "name": "head_low",
+   "origin": [
+    -5,
+    -1,
+    -6
+   ],
+   "dims": [
+    10,
+    3,
+    12
+   ],
+   "world_origin": [
+    -5.0,
+    1.0,
+    -6.0
+   ],
+   "uv": [
+    118,
+    25
+   ],
+   "painter": "head"
+  },
+  {
+   "part": "arm_ub_r",
+   "name": "arm_ub_r_box",
+   "origin": [
+    -2.0,
+    -0.4,
+    -1.5
+   ],
+   "dims": [
+    4,
+    7,
+    3
+   ],
+   "world_origin": [
+    3.5999999999999996,
+    3.6,
+    -6.7
+   ],
+   "uv": [
+    163,
+    25
+   ],
+   "painter": "arm"
+  },
+  {
+   "part": "arm_fb_r",
+   "name": "arm_fb_r_box",
+   "origin": [
+    -2.0,
+    -0.4,
+    -1.5
+   ],
+   "dims": [
+    4,
+    6,
+    3
+   ],
+   "world_origin": [
+    6.800000000000001,
+    9.799999999999999,
+    -8.1
+   ],
+   "uv": [
+    178,
+    25
+   ],
+   "painter": "arm"
+  },
+  {
+   "part": "hand_belly_r",
+   "name": "hand_belly_r_box",
+   "origin": [
+    -2.5,
+    -2.0,
+    -1.0
+   ],
+   "dims": [
+    5,
+    4,
+    2
+   ],
+   "world_origin": [
+    0.2999999999999998,
+    8.8,
+    -9.3
+   ],
+   "uv": [
+    193,
+    25
+   ],
+   "painter": "hand"
+  },
+  {
+   "part": "arm_ub_l",
+   "name": "arm_ub_l_box",
+   "origin": [
+    -2.0,
+    -0.4,
+    -1.5
+   ],
+   "dims": [
+    4,
+    7,
+    3
+   ],
+   "world_origin": [
+    -7.6,
+    3.6,
+    -6.7
+   ],
+   "uv": [
+    208,
+    25
+   ],
+   "painter": "arm"
+  },
+  {
+   "part": "arm_fb_l",
+   "name": "arm_fb_l_box",
+   "origin": [
+    -2.0,
+    -0.4,
+    -1.5
+   ],
+   "dims": [
+    4,
+    6,
+    3
+   ],
+   "world_origin": [
+    -10.8,
+    9.799999999999999,
+    -8.1
+   ],
+   "uv": [
+    223,
+    25
+   ],
+   "painter": "arm"
+  },
+  {
+   "part": "hand_belly_l",
+   "name": "hand_belly_l_box",
+   "origin": [
+    -2.5,
+    -2.0,
+    -1.0
+   ],
+   "dims": [
+    5,
+    4,
+    2
+   ],
+   "world_origin": [
+    -5.3,
+    8.8,
+    -9.3
+   ],
+   "uv": [
+    238,
+    25
+   ],
+   "painter": "hand"
+  },
+  {
+   "part": "arm_hb_r",
+   "name": "arm_hb_r_box",
+   "origin": [
+    -1.5,
+    -0.4,
+    -1.5
+   ],
+   "dims": [
+    3,
+    6,
+    3
+   ],
+   "world_origin": [
+    4.1,
+    3.6,
+    -6.3
+   ],
+   "uv": [
+    1,
+    44
+   ],
+   "painter": "arm"
+  },
+  {
+   "part": "arm_hf_r",
+   "name": "arm_hf_r_box",
+   "origin": [
+    -1.5,
+    -0.4,
+    -1.5
+   ],
+   "dims": [
+    3,
+    7,
+    3
+   ],
+   "world_origin": [
+    6.5,
+    -1.9,
+    -6.9
+   ],
+   "uv": [
+    14,
+    44
+   ],
+   "painter": "arm"
+  },
+  {
+   "part": "hand_head_r",
+   "name": "hand_head_r_box",
+   "origin": [
+    -2,
+    -1,
+    -1.5
+   ],
+   "dims": [
+    4,
+    2,
+    3
+   ],
+   "world_origin": [
+    1.2000000000000002,
+    -7.0,
+    -6.7
+   ],
+   "uv": [
+    27,
+    44
+   ],
+   "painter": "hand"
+  },
+  {
+   "part": "arm_hb_l",
+   "name": "arm_hb_l_box",
+   "origin": [
+    -1.5,
+    -0.4,
+    -1.5
+   ],
+   "dims": [
+    3,
+    6,
+    3
+   ],
+   "world_origin": [
+    -7.1,
+    3.6,
+    -6.3
+   ],
+   "uv": [
+    42,
+    44
+   ],
+   "painter": "arm"
+  },
+  {
+   "part": "arm_hf_l",
+   "name": "arm_hf_l_box",
+   "origin": [
+    -1.5,
+    -0.4,
+    -1.5
+   ],
+   "dims": [
+    3,
+    7,
+    3
+   ],
+   "world_origin": [
+    -9.5,
+    -1.9,
+    -6.9
+   ],
+   "uv": [
+    55,
+    44
+   ],
+   "painter": "arm"
+  },
+  {
+   "part": "hand_head_l",
+   "name": "hand_head_l_box",
+   "origin": [
+    -2,
+    -1,
+    -1.5
+   ],
+   "dims": [
+    4,
+    2,
+    3
+   ],
+   "world_origin": [
+    -5.2,
+    -7.0,
+    -6.7
+   ],
+   "uv": [
+    68,
+    44
+   ],
+   "painter": "hand"
+  },
+  {
+   "part": "snow_cap",
+   "name": "snow_cap",
+   "origin": [
+    -4.5,
+    -11,
+    -4.5
+   ],
+   "dims": [
+    9,
+    1,
+    9
+   ],
+   "world_origin": [
+    -4.5,
+    -9.0,
+    -4.5
+   ],
+   "uv": [
+    83,
+    44
+   ],
+   "painter": "snow"
+  },
+  {
+   "part": "crown_tuft",
+   "name": "tuft_mid",
+   "origin": [
+    -1,
+    -13,
+    -1
+   ],
+   "dims": [
+    2,
+    3,
+    2
+   ],
+   "world_origin": [
+    -1.0,
+    -11.0,
+    -1.0
+   ],
+   "uv": [
+    120,
+    44
+   ],
+   "painter": "grass"
+  },
+  {
+   "part": "crown_tuft",
+   "name": "tuft_left",
+   "origin": [
+    -3,
+    -12,
+    -1
+   ],
+   "dims": [
+    1,
+    2,
+    2
+   ],
+   "world_origin": [
+    -3.0,
+    -10.0,
+    -1.0
+   ],
+   "uv": [
+    129,
+    44
+   ],
+   "painter": "grass"
+  },
+  {
+   "part": "crown_tuft",
+   "name": "tuft_right",
+   "origin": [
+    2,
+    -12,
+    -1
+   ],
+   "dims": [
+    1,
+    2,
+    2
+   ],
+   "world_origin": [
+    2.0,
+    -10.0,
+    -1.0
+   ],
+   "uv": [
+    136,
+    44
+   ],
+   "painter": "grass"
+  },
+  {
+   "part": "leaf_tuft",
+   "name": "leaf_a",
+   "origin": [
+    4.0,
+    -8.0,
+    -5.0
+   ],
+   "dims": [
+    2,
+    3,
+    2
+   ],
+   "world_origin": [
+    4.0,
+    -6.0,
+    -5.0
+   ],
+   "uv": [
+    143,
+    44
+   ],
+   "painter": "leaf"
+  },
+  {
+   "part": "leaf_tuft",
+   "name": "leaf_b",
+   "origin": [
+    5.0,
+    -9.0,
+    -4.0
+   ],
+   "dims": [
+    2,
+    2,
+    2
+   ],
+   "world_origin": [
+    5.0,
+    -7.0,
+    -4.0
+   ],
+   "uv": [
+    152,
+    44
+   ],
+   "painter": "leaf"
+  },
+  {
+   "part": "eyes_open",
+   "name": "eye_l_open",
+   "origin": [
+    -4.5,
+    -8.0,
+    -6.06
+   ],
+   "dims": [
+    4,
+    4,
+    0
+   ],
+   "world_origin": [
+    -4.5,
+    -6.0,
+    -6.06
+   ],
+   "uv": [
+    161,
+    44
+   ],
+   "painter": "eye_open"
+  },
+  {
+   "part": "eyes_open",
+   "name": "eye_r_open",
+   "origin": [
+    0.5,
+    -8.0,
+    -6.06
+   ],
+   "dims": [
+    4,
+    4,
+    0
+   ],
+   "world_origin": [
+    0.5,
+    -6.0,
+    -6.06
+   ],
+   "uv": [
+    166,
+    44
+   ],
+   "painter": "eye_open"
+  },
+  {
+   "part": "eyes_shut",
+   "name": "eye_l_shut",
+   "origin": [
+    -4.4,
+    -7.0,
+    -6.06
+   ],
+   "dims": [
+    4,
+    2,
+    0
+   ],
+   "world_origin": [
+    -4.4,
+    -5.0,
+    -6.06
+   ],
+   "uv": [
+    171,
+    44
+   ],
+   "painter": "eye_shut"
+  },
+  {
+   "part": "eyes_shut",
+   "name": "eye_r_shut",
+   "origin": [
+    0.4,
+    -7.0,
+    -6.06
+   ],
+   "dims": [
+    4,
+    2,
+    0
+   ],
+   "world_origin": [
+    0.4,
+    -5.0,
+    -6.06
+   ],
+   "uv": [
+    176,
+    44
+   ],
+   "painter": "eye_shut"
+  },
+  {
+   "part": "mouth_closed",
+   "name": "mouth_line",
+   "origin": [
+    -2.0,
+    -1.4,
+    -6.06
+   ],
+   "dims": [
+    4,
+    1,
+    0
+   ],
+   "world_origin": [
+    -2.0,
+    0.6000000000000001,
+    -6.06
+   ],
+   "uv": [
+    181,
+    44
+   ],
+   "painter": "mouth_closed"
+  },
+  {
+   "part": "mouth_open",
+   "name": "mouth_laugh",
+   "origin": [
+    -4.0,
+    -3.8,
+    -6.06
+   ],
+   "dims": [
+    8,
+    5,
+    0
+   ],
+   "world_origin": [
+    -4.0,
+    -1.7999999999999998,
+    -6.06
+   ],
+   "uv": [
+    186,
+    44
+   ],
+   "painter": "mouth_open"
+  }
+ ],
+ "variants": [
+  "stone",
+  "granite",
+  "andesite",
+  "diorite",
+  "sandstone",
+  "red_sandstone",
+  "calcite",
+  "deepslate",
+  "tuff",
+  "dripstone_block",
+  "grass_block",
+  "oak_log",
+  "spruce_log",
+  "birch_log",
+  "jungle_log",
+  "acacia_log",
+  "dark_oak_log",
+  "mangrove_log",
+  "cherry_log",
+  "pale_oak_log",
+  "poplar_log",
+  "oak_leaves",
+  "spruce_leaves",
+  "birch_leaves",
+  "jungle_leaves",
+  "acacia_leaves",
+  "dark_oak_leaves",
+  "mangrove_leaves",
+  "cherry_leaves",
+  "pale_oak_leaves",
+  "red_poplar_leaves",
+  "orange_poplar_leaves",
+  "yellow_poplar_leaves",
+  "azalea_leaves",
+  "flowering_azalea_leaves",
+  "packed_ice",
+  "air"
+ ]
+}

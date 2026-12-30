@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "naiwa_showcase",
+  "name": "Naiwa Visual Showcase (test-only)",
+  "version": "1.0.0",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.naiwadiversity.showcase.ClientShowcase"] },
+  "depends": { "minecraft": "26.3", "naiwadiversity": "*" }
+}

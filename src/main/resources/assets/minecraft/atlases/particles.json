@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "naiwadiversity:particle/naiwa_smoke_puff_0"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "naiwadiversity:particle/naiwa_smoke_puff_1"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "naiwadiversity:particle/naiwa_smoke_puff_2"
+    }
+  ]
+}

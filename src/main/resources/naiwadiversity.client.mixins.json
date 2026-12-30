@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.naiwadiversity.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "LivingEntityRendererMixin",
+    "PlayerModelMixin",
+    "CameraMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.naiwadiversity.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["TreeFeatureMixin", "SaplingMixin"],
+  "injectors": {"defaultRequire": 1}
+}

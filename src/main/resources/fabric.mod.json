@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "naiwadiversity",
+  "version": "1.0.0",
+  "name": "NaiwaDiversity",
+  "description": "Hidden Naiwa (laughing milk-frog) ambushes in cave walls, hillsides, snowy slopes, tree trunks, leaf canopies and ice walls. Every mimic wakes into a custom Naiwa mob that bursts into the standard belly laugh.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.naiwadiversity.NaiwaDiversity"
+    ],
+    "client": [
+      "dev.naiwadiversity.client.RockSkins",
+      "dev.naiwadiversity.client.NaiwaClient"
+    ]
+  },
+  "mixins": [
+    "naiwadiversity.mixins.json",
+    {
+      "config": "naiwadiversity.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.170.0"
+  }
+}
